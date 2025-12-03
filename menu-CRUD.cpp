@@ -45,7 +45,7 @@ void update (int a[])
         }
         
     }
-    if(found=false)
+    if(found==false)
     {
         cout<<"Number not found"<<endl;
     }
@@ -82,6 +82,8 @@ void show(int a[])
 
 int main()
 {
+    int a[20];
+    
     cout<<"Press 1 to Add "<<endl;
     cout<<"Press 2 to Search "<<endl;
     cout<<"Press 3 to Delete "<<endl;
@@ -93,7 +95,7 @@ int main()
     int choice;
     cout<<"\nEnter your choice "<<endl;
     cin>>choice;
-    int a[20];
+    
 
     switch(choice)
     {
